@@ -1,0 +1,18 @@
+#ifndef CONFIG_H
+#define CONFIG_H
+
+// WI-FI BILGILERI (Wokwi simulasyonu icin "Wokwi-GUEST" / bos sifre kullanin)
+#define WIFI_SSID       "WIFI_AGINIZIN_ADI"
+#define WIFI_PASS       "WIFI_SIFRENIZ"
+
+// TELEGRAM BILGILERI (BotFather'dan token, @userinfobot'tan chat id alin)
+#define BOT_TOKEN       "BURAYA_BOT_TOKEN"
+#define CHAT_ID         "BURAYA_CHAT_ID"
+
+// DONANIM
+#define DHT_PIN         4
+#define DHT_TYPE        DHT22
+#define TEMP_THRESHOLD  30.0
+#define SENSOR_READ_DELAY_MS 5000 // Sensor okuma araligi (ms)
+
+#endif
